@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Elite Decor - Premium event decoration for weddings, parties, anniversaries & corporate events. Transform your special moments with elegant designs.">
+    <meta name="keywords" content="event decoration, wedding decor, party decoration, anniversary decor, corporate events, event design">
+    <meta name="author" content="Elite Decor">
+    <title>Elite Decor | Premium Event Decoration & Design</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- css -->
+     <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+
+<header id="header">
+    <div class="container">
+        <div class="navbar">
+            <div class="nav-left">
+                <div class="logo" data-section="home">ADEL<span>decco</span></div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a data-section="home" class="active" data-key="nav_home">Home</a></li>
+                    <li><a data-section="services" data-key="nav_services">Services</a></li>
+                    <li><a data-section="about" data-key="nav_about">About</a></li>
+                    <li><a data-section="gallery" data-key="nav_gallery">Gallery</a></li>
+                    <li><a data-section="contact" data-key="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="header-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="rw">KIN</button>
+                </div>
+                <button class="btn btn-outline btn-sm" id="bookNowBtn" data-key="book_now">Book Now</button>
+                <button class="mobile-menu-btn" id="menuBtn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title"><span data-key="hero_title_span">Transform Your</span> <span data-key="hero_title_highlight">Special Moments</span> <span data-key="hero_title_end">Into Masterpieces</span></h1>
+                <p class="hero-sub" data-key="hero_sub">Premium decoration for weddings, parties, anniversaries & corporate events. Let us bring your vision to life with elegance and creativity.</p>
+                <button data-section="contact" class="btn" data-key="plan_event">Plan Your Event →</button>
+                <div class="hero-stats">
+                    <div><div class="number" data-key="stat_events">500+</div><div data-key="stat_events_label">Events</div></div>
+                    <div><div class="number" data-key="stat_satisfaction">98%</div><div data-key="stat_satisfaction_label">Satisfaction</div></div>
+                    <div><div class="number" data-key="stat_years">10+</div><div data-key="stat_years_label">Years</div></div>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="./img/wedding_01.jpg" alt="Luxury Event Decoration">
+            </div>
+        </div>
+    </section>
+
+    <!-- IMAGE SLIDER SECTION (NEW) -->
+    <section id="slider" class="slider-section">
+        <div class="container">
+            <h2 class="section-title" data-key="slider_title">Our Beautiful Work</h2>
+            <p class="section-sub" data-key="slider_sub">Browse through our stunning event transformations</p>
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <button class="slider-btn slider-btn-prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn slider-btn-next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+                    <div class="slider-track" id="sliderTrack">
+                        <div class="slider-slide">
+                            <img src="./img/wedding_19.jpg" alt="Wedding Decoration">
+                            <div class="slider-caption">
+                                <h3 data-key="slide1_title">Elegant Wedding Setup</h3>
+                                <p data-key="slide1_desc">Luxury wedding decoration with floral arches and ambient lighting</p>
+                            </div>
+                        </div>
+                        <div class="slider-slide">
+                            <img src="./img/wedding_20.jpg" alt="Birthday Party">
+                            <div class="slider-caption">
+                                <h3 data-key="slide2_title">Vibrant Birthday Party</h3>
+                                <p data-key="slide2_desc">Colorful themed decorations for unforgettable celebrations</p>
+                            </div>
+                        </div>
+                        <div class="slider-slide">
+                            <img src="./img/wedding_21.jpg" alt="Corporate Event">
+                            <div class="slider-caption">
+                                <h3 data-key="slide3_title">Professional Corporate Event</h3>
+                                <p data-key="slide3_desc">Elegant corporate gala with branded decorations</p>
+                            </div>
+                        </div>
+
+                        <div class="slider-slide">
+                            <img src="./img/wedding_22.jpg" alt="Anniversary Celebration">
+                            <div class="slider-caption">
+                                <h3 data-key="slide4_title">Romantic Anniversary</h3>
+                                <p data-key="slide4_desc">Timeless designs for milestone celebrations</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slider-slide">
+                            <img src="./img/wedding_23.jpg" alt="Anniversary Celebration">
+                            <div class="slider-caption">
+                                <h3 data-key="slide4_title">Romantic Anniversary</h3>
+                                <p data-key="slide4_desc">Timeless designs for milestone celebrations</p>
+                            </div>
+                        </div>
+                        
+
+                        <div class="slider-slide">
+                            <img src="./img/wedding_24.jpg" alt="Anniversary Celebration">
+                            <div class="slider-caption">
+                                <h3 data-key="slide4_title">Romantic Anniversary</h3>
+                                <p data-key="slide4_desc">Timeless designs for milestone celebrations</p>
+                            </div>
+                        </div>
+                         <div class="slider-slide">
+                            <img src="./img/wedding_25.jpg" alt="Anniversary Celebration">
+                            <div class="slider-caption">
+                                <h3 data-key="slide4_title">Romantic Anniversary</h3>
+                                <p data-key="slide4_desc">Timeless designs for milestone celebrations</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section-dark">
+        <div class="container">
+            <h2 class="section-title" data-key="services_title">Our Premium Services</h2>
+            <p class="section-sub" data-key="services_sub">We create unforgettable experiences with our signature decoration styles</p>
+            <div class="services-grid">
+                <div class="service-card"><i class="fas fa-ring"></i><h3 data-key="service_wedding_title">Wedding Decoration</h3><p data-key="service_wedding_desc">Beautiful curved decorations, flower paths, table decorations, and soft lights to make your special day perfect.</p><ul class="service-features"><li><i class="fas fa-check"></i> <span data-key="service_wedding_feat1">Ceremony Setup</span></li><li><i class="fas fa-check"></i> <span data-key="service_wedding_feat2">Reception Decor</span></li><li><i class="fas fa-check"></i> <span data-key="service_wedding_feat3">Floral Arrangements</span></li></ul></div>
+                <div class="service-card"><i class="fas fa-champagne-glasses"></i><h3 data-key="service_party_title">Party Decoration</h3><p data-key="service_party_desc">Birthdays, bridal showers, themed parties with vibrant decor and custom backdrops.</p><ul class="service-features"><li><i class="fas fa-check"></i> <span data-key="service_party_feat1">Themed Decor</span></li><li><i class="fas fa-check"></i> <span data-key="service_party_feat2">Balloon Garlands</span></li><li><i class="fas fa-check"></i> <span data-key="service_party_feat3">Photo Backdrops</span></li></ul></div>
+                <div class="service-card"><i class="fas fa-calendar-check"></i><h3 data-key="service_anniversary_title">Anniversary Decor</h3><p data-key="service_anniversary_desc">Romantic backdrops, elegant table settings & timeless designs for milestone celebrations.</p><ul class="service-features"><li><i class="fas fa-check"></i> <span data-key="service_anniversary_feat1">Romantic Lighting</span></li><li><i class="fas fa-check"></i> <span data-key="service_anniversary_feat2">Custom Signage</span></li><li><i class="fas fa-check"></i> <span data-key="service_anniversary_feat3">Memory Displays</span></li></ul></div>
+                <div class="service-card"><i class="fas fa-briefcase"></i><h3 data-key="service_corporate_title">Corporate Events</h3><p data-key="service_corporate_desc">Gala dinners, conferences, product launches with professional branding integration.</p><ul class="service-features"><li><i class="fas fa-check"></i> <span data-key="service_corporate_feat1">Stage Design</span></li><li><i class="fas fa-check"></i> <span data-key="service_corporate_feat2">Branded Decor</span></li><li><i class="fas fa-check"></i> <span data-key="service_corporate_feat3">Lighting & AV</span></li></ul></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title" data-key="about_title">About ADELdecco</h2>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3 data-key="about_story_title">Our Story</h3>
+                    <p data-key="about_story_p1">Founded in 2015, Elite Decor began with a simple mission: to transform ordinary spaces into extraordinary experiences. What started as a small passion project has grown into one of the most trusted event decoration companies in the region.</p>
+                    <p data-key="about_story_p2">We believe that every celebration deserves to be remembered. Our team of creative designers, floral specialists, and decor experts work tirelessly to bring your unique vision to life, ensuring every detail reflects your personality and style.</p>
+                    <div class="mission-vision">
+                        <div class="mission"><h4 data-key="mission_title">Our Mission</h4><p data-key="mission_text">To create unforgettable moments through exceptional design and impeccable service.</p></div>
+                        <div class="vision"><h4 data-key="vision_title">Our Vision</h4><p data-key="vision_text">To be the premier event decoration company known for creativity and excellence.</p></div>
+                    </div>
+                </div>
+                <div class="about-img"><img src="./img/wedding_00.jpeg" alt="Our Team"></div>
+            </div>
+            <h3 style="text-align: center; margin: 50px 0 30px;" data-key="team_title">Meet Our Creative Team</h3>
+            <div class="team-grid">
+                <div class="team-card"><img src="./img/wedding_07.jpg"><h4>Sarah Johnson</h4><p data-key="team_role1">Creative Director</p><small data-key="team_exp1">10+ years of experience</small></div>
+                <div class="team-card"><img src="./img/wedding_26.jpg"><h4>David Chen</h4><p data-key="team_role2">Lead Designer</p><small data-key="team_exp2">Specializes in weddings</small></div>
+                <div class="team-card"><img src="./img/wedding_09.jpg"><h4>Maria Garcia</h4><p data-key="team_role3">Floral Specialist</p><small data-key="team_exp3">Certified florist</small></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="section-dark">
+        <div class="container">
+            <h2 class="section-title" data-key="gallery_title">Our Work Gallery</h2>
+            <p class="section-sub" data-key="gallery_sub">Browse through our portfolio of stunning events</p>
+            <div class="gallery-categories">
+                <button class="gallery-filter active" data-filter="all" data-key="filter_all">All</button>
+                <button class="gallery-filter" data-filter="wedding" data-key="filter_wedding">Weddings</button>
+                <button class="gallery-filter" data-filter="party" data-key="filter_party">Parties</button>
+                <button class="gallery-filter" data-filter="corporate" data-key="filter_corporate">Corporate</button>
+            </div>
+            <div class="gallery-grid" id="galleryContainer"></div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-key="testimonials_title">What Our Clients Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card"><i class="fas fa-quote-left"></i><p data-key="testimonial1_text">"Absolutely stunning! They transformed our wedding into a fairytale. Every detail was perfect."</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="client-name" data-key="testimonial1_name">— Sarah & Michael</div></div>
+                <div class="testimonial-card"><i class="fas fa-quote-left"></i><p data-key="testimonial2_text">"Professional, creative, and stress-free. Our corporate gala was a huge success thanks to their team."</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="client-name" data-key="testimonial2_name">— James K., Corporate Client</div></div>
+                <div class="testimonial-card"><i class="fas fa-quote-left"></i><p data-key="testimonial3_text">"The 25th anniversary decor was breathtaking. They captured our love story perfectly."</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="client-name" data-key="testimonial3_name">— Robert & Linda</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-dark">
+        <div class="container">
+            <h2 class="section-title" data-key="contact_title">Contact & Book Your Event</h2>
+            <p class="section-sub" data-key="contact_sub">Let's start planning your dream celebration</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-key="contact_info_title">Get In Touch</h3>
+                    <div class="contact-detail"><i class="fas fa-map-marker-alt"></i><div><strong data-key="contact_visit">Visit Us</strong><br><span data-key="contact_address">123 Event Avenue, Downtown, NY 10001</span></div></div>
+                    <div class="contact-detail"><i class="fas fa-phone-alt"></i><div><strong data-key="contact_call">Call Us</strong><br>(+250) 787 273 736.</div></div>
+                    <div class="contact-detail"><i class="fas fa-envelope"></i><div><strong data-key="contact_email">Email Us</strong><br>adelinemutuyimana174@gmail.com</div></div>
+                    <div class="contact-detail"><i class="fas fa-clock"></i><div><strong data-key="contact_hours">Business Hours</strong><br><span data-key="contact_hours_text">7/7-08AM-08PM</span></div></div>
+                    <div class="social-links"><a href="https://business.whatsapp.com/"><i class="fab fa-whatsapp"></i></a><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-pinterest"></i></a></div>
+                </div>
+                <div class="booking-form">
+                    <h3 data-key="booking_title">Request a Booking</h3>
+                    <form action="https://formspree.io/f/xgorpbjj" method="post" id="bookingForm">
+                        <div class="form-group"><input type="text" id="bookingName" placeholder="Full Name" required data-key-placeholder="placeholder_name"></div>
+                        <div class="form-group"><input type="email" id="bookingEmail" placeholder="Email Address" required data-key-placeholder="placeholder_email"></div>
+                        <div class="form-group"><input type="tel" id="bookingPhone" placeholder="Phone Number" data-key-placeholder="placeholder_phone"></div>
+                        <div class="form-group"><select id="bookingEvent"><option data-key="event_wedding">Wedding</option><option data-key="event_party">Party</option><option data-key="event_anniversary">Anniversary</option><option data-key="event_corporate">Corporate Event</option></select></div>
+                        <div class="form-group"><input type="date" id="bookingDate"></div>
+                        <div class="form-group"><textarea rows="4" id="bookingMessage" placeholder="Tell us about your vision, theme, and any special requests..." data-key-placeholder="placeholder_message"></textarea></div>
+                        <button type="submit" class="btn" data-key="send_request">Send Request →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer id="footer">
+    <div class="container">
+        <div class="logo" style="color: #e8d9ce; margin-bottom: 15px; cursor: pointer;" data-section="home">ELITE<span style="color: var(--primary);">DECOR</span></div>
+        <p data-key="footer_copyright">© 2025 Elite Decor — Creating Unforgettable Moments</p>
+        <div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-pinterest"></i></a></div>
+    </div>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+<div id="toast" class="toast-msg"></div>
+
+<!-- js -->
+ <script src="./js/script.js"></script>
+</body>
+</html>
